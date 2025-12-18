@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antonina Górka – CV</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Theme Extension -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F2A1D',       // Navy Green
+            primaryLight: '#1E4532',
+            neutralBg: '#F7F8F7',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-neutralBg text-gray-800 font-sans">
+
+  <!-- ================= HEADER / HERO ================= -->
+  <header class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-[160px_1fr] gap-10 items-start">
+
+      <!-- ===== PHOTO PLACEHOLDER ===== -->
+      <div class="flex justify-start">
+        <div class="w-40 h-40 rounded-xl bg-gray-200 border border-gray-300 flex items-center justify-center text-gray-500 text-sm">
+          Zdjęcie
+        </div>
+        <!--
+          👉 Wstaw zdjęcie:
+          <img src="antonina.jpg" alt="Zdjęcie Antoniny Górki"
+               class="w-40 h-40 rounded-xl object-cover" />
+        -->
+      </div>
+
+      <!-- ===== MAIN HERO CONTENT ===== -->
+      <div>
+        <h1 class="font-serif text-4xl md:text-5xl text-primary mb-4">
+          Antonina Górka
+        </h1>
+
+        <p class="text-lg text-gray-600 mb-6 max-w-2xl">
+          Studentka kierunku <strong>Nowe Media i Dziennikarstwo</strong> na Uniwersytecie Civitas w Warszawie.
+          Doświadczenie w obsłudze klienta, pracy administracyjnej oraz logistyce.
+        </p>
+
+        <!-- ===== CONTACT INFO ===== -->
+        <ul class="space-y-2 text-gray-700">
+          <li>
+            📧
+            <a href="mailto:gorkaantonina@gmail.com"
+               class="underline hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              gorkaantonina@gmail.com
+            </a>
+          </li>
+          <li>
+            📞
+            <a href="tel:+48546389211"
+               class="underline hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              +48 546 389 211
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+      <div class="max-w-3xl">
+        <h2 class="font-serif text-3xl text-primary mb-6">
+          O mnie
+        </h2>
+        <p class="text-gray-700 leading-relaxed">
+          Jestem studentką Uniwersytetu Civitas (od 2024 roku), zainteresowaną komunikacją,
+          nowymi mediami oraz profesjonalną obsługą klienta. Cenię sobie dobrą organizację pracy,
+          kontakt z ludźmi oraz odpowiedzialność.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="bg-white py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="font-serif text-3xl text-primary mb-12">
+          Doświadczenie zawodowe
+        </h2>
+
+        <div class="space-y-10 max-w-4xl">
+
+          <article>
+            <h3 class="font-semibold text-lg">
+              Obsługa klienta – Hala Mirowska i Hala Kopińska (Warszawa)
+            </h3>
+            <p class="text-sm text-gray-500 mb-2">2022 – obecnie</p>
+            <p>
+              Bezpośrednia obsługa klientów, sprzedaż, współpraca z dostawcami
+              oraz dbałość o wysoki standard obsługi.
+            </p>
+          </article>
+
+          <article>
+            <h3 class="font-semibold text-lg">
+              Obsługa dostaw – magazyny w Jaktorowie
+            </h3>
+            <p class="text-sm text-gray-500 mb-2">2024 – obecnie</p>
+            <p>
+              Przyjmowanie dostaw, organizacja pracy magazynu,
+              odpowiedzialność za poprawność procesów logistycznych.
+            </p>
+          </article>
+
+          <article>
+            <h3 class="font-semibold text-lg">
+              Recepcja – Kancelaria Notarialna HPMS (Warszawa)
+            </h3>
+            <p class="text-sm text-gray-500 mb-2">2024 – obecnie</p>
+            <p>
+              Profesjonalna obsługa klientów kancelarii, kontakt telefoniczny,
+              wsparcie administracyjne oraz organizacyjne.
+            </p>
+          </article>
+
+          <article>
+            <h3 class="font-semibold text-lg">
+              Obsługa klienta – sieć sklepów Żabka
+            </h3>
+            <p class="text-sm text-gray-500 mb-2">2020 – 2021</p>
+            <p>
+              Pierwsze doświadczenie zawodowe, praca z klientem,
+              odpowiedzialność za powierzone zadania.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+      <h2 class="font-serif text-3xl text-primary mb-10">
+        Umiejętności i języki
+      </h2>
+
+      <div class="grid sm:grid-cols-2 gap-12 max-w-4xl">
+
+        <div>
+          <h3 class="font-semibold mb-4">Języki obce</h3>
+          <ul class="space-y-2">
+            <li>🇬🇧 Angielski – B2</li>
+            <li>🇪🇸 Hiszpański – A2 / B1</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-4">Kompetencje</h3>
+          <ul class="space-y-2">
+            <li>Obsługa klienta</li>
+            <li>Komunikacja interpersonalna</li>
+            <li>Praca administracyjna</li>
+            <li>Dobra organizacja pracy</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-8 text-center text-sm text-gray-500">
+    © 2025 Antonina Górka
+  </footer>
+
+</body>
+</html>
